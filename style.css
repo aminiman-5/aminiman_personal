@@ -1,0 +1,506 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    color: #333333;
+    background-color: #F8FBF8; /* Very light natural green-tint */
+    font-size: 16px;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #E5EBE5; /* Soft sage border */
+    padding: 1.5rem 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #333333;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 0.6rem 1.2rem;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #688F6E; /* Soft sage green */
+    color: #FFFFFF;
+}
+
+nav a.active {
+    background-color: #2D5A3D; /* Deep forest green */
+    color: #FFFFFF;
+}
+
+/* Main Content Padding (for fixed header) */
+main {
+    padding-top: 120px;
+}
+
+/* Intro Section (pic left, text right) */
+.intro-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    flex-wrap: wrap;
+    background-color: #FFFFFF;
+}
+
+.float-left {
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    flex-shrink: 0;
+}
+
+.text-right p,
+.text-right ul {
+    font-size: 1.2rem;
+    color: #555555;
+}
+
+/* About Sections (text left, pic right) */
+.about-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    display: flex;
+    align-items: center;
+    gap: 4rem;
+    flex-wrap: wrap-reverse;
+    background-color: #F0F7F0; /* Very light sage */
+}
+
+.text-left h1 {
+    font-size: 2.8rem;
+    color: #2D5A3D;
+    margin-bottom: 1.5rem;
+}
+
+.text-left p {
+    font-size: 1.2rem;
+    color: #555555;
+}
+
+.float-right {
+    width: 350px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    flex-shrink: 0;
+}
+
+/* Concept Section (centered) */
+.concept-section {
+    text-align: center;
+    padding: 6rem 2rem;
+    background-color: #FFFFFF;
+}
+
+.concept-section h2 {
+    font-size: 2.4rem;
+    color: #2D5A3D;
+    margin-bottom: 2rem;
+}
+
+.concept-section p {
+    max-width: 800px;
+    margin: 0 auto;
+    font-size: 1.2rem;
+    color: #555555;
+}
+
+/* Footer */
+footer {
+    background-color: #2D5A3D; /* Deep forest green */
+    color: #A8C4A8; /* Light muted green text */
+    text-align: center;
+    padding: 3rem 2rem;
+    margin-top: 4rem;
+}
+
+footer p {
+    margin-bottom: 1rem;
+}
+
+.back-to-top {
+    color: #688F6E;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.back-to-top:hover {
+    color: #FFFFFF;
+}
+
+/* Biodata-Specific Enhancements */
+.biodata-box {
+    background-color: #2D5A3D;
+    color: #FFFFFF;
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    max-width: 350px;
+}
+
+.biodata-box h2 {
+    font-size: 2.2rem;
+    line-height: 1.3;
+}
+
+.personal-details {
+    list-style: none;
+    font-size: 1.2rem;
+}
+
+.personal-details li {
+    margin-bottom: 1.2rem;
+}
+
+.personal-details strong {
+    color: #2D5A3D;
+    min-width: 140px;
+    display: inline-block;
+}
+
+/* Responsive */
+@media (max-width: 868px) {
+    .intro-section,
+    .about-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .float-left,
+    .float-right {
+        width: 280px;
+    }
+
+    nav ul {
+        gap: 1.5rem;
+    }
+}
+
+@media (max-width: 480px) {
+    nav a {
+        font-size: 1rem;
+        padding: 0.5rem 1rem;
+    }
+
+    .float-left,
+    .float-right {
+        width: 100%;
+        max-width: 300px;
+    }
+}
+
+/* Skills Page Specific */
+
+/* Re-use biodata-box style for the first section title box */
+.skills-box {
+    background-color: #2D5A3D;
+    color: #FFFFFF;
+    padding: 3rem 2rem;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+    max-width: 350px;
+}
+
+.skills-box h2 {
+    font-size: 2.2rem;
+    line-height: 1.3;
+}
+
+/* Second Section: Two cards side by side */
+.skills-duo-section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    display: flex;
+    gap: 4rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: #F0F7F0;
+}
+
+.skill-card-left,
+.skill-card-right {
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    background-color: #FFFFFF;
+    padding: 3rem 2.5rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.skill-card-left h2,
+.skill-card-right h2,
+.skill-card-center h2 {
+    font-size: 2rem;
+    color: #2D5A3D;
+    margin-bottom: 1.5rem;
+}
+
+.skill-card-left p,
+.skill-card-right p,
+.skill-card-center p {
+    font-size: 1.15rem;
+    color: #555555;
+}
+
+/* Third Section: Centered single card */
+.skill-card-center {
+    max-width: 800px;
+    margin: 0 auto;
+    background-color: #FFFFFF;
+    padding: 4rem 3rem;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+/* Experience Page - Reverse layout for second section */
+.about-section {
+    flex-direction: row-reverse; /* Text left, box right */
+    background-color: #F0F7F0; /* Light sage for contrast */
+}
+
+.about-section .text-left {
+    text-align: left;
+}
+
+/* Keep other sections normal */
+.intro-section {
+    flex-direction: row; /* Box left, text right */
+}
+
+/* Responsive - stack naturally on mobile */
+@media (max-width: 868px) {
+    .intro-section,
+    .about-section {
+        flex-direction: column !important; /* Always stack on small screens */
+        text-align: center;
+    }
+
+    .float-left,
+    .float-right {
+        margin-bottom: 2rem;
+    }
+
+    .experience-box {
+        max-width: 300px;
+        padding: 3rem 2rem;
+    }
+
+    .experience-box h2 {
+        font-size: 2.2rem;
+    }
+}
+/* Page Title - EXPERIENCES (perfectly centered) */
+.page-title-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh; /* Takes a good portion of the screen */
+    padding: 6rem 2rem;
+    background-color: #FFFFFF;
+    text-align: center;
+}
+
+.page-title-section h1 {
+    font-size: 5rem;
+    font-weight: 700;
+    color: #2D5A3D; /* Deep forest green */
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+/* Subtle underline */
+.page-title-section h1::after {
+    content: '';
+    display: block;
+    width: 150px;
+    height: 5px;
+    background-color: #688F6E; /* Soft sage green */
+    margin: 2rem auto 0;
+    border-radius: 3px;
+}
+
+/* Responsive */
+@media (max-width: 868px) {
+    .page-title-section {
+        min-height: 50vh;
+        padding: 4rem 2rem;
+    }
+
+    .page-title-section h1 {
+        font-size: 3.5rem;
+        letter-spacing: 6px;
+    }
+
+    .page-title-section h1::after {
+        width: 120px;
+        height: 4px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-title-section h1 {
+        font-size: 2.8rem;
+        letter-spacing: 4px;
+    }
+}
+
+
+/* Gallery Page */
+.gallery-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 2rem;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 3rem;
+    background-color: #FFFFFF;
+}
+
+/* Alternate background for second section */
+.gallery-section:nth-child(3) {  /* First gallery section */
+    background-color: #FFFFFF;
+}
+
+.gallery-section:nth-child(4) {  /* Second gallery section */
+    background-color: #F0F7F0;
+}
+
+.gallery-section figure {
+    margin: 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s ease;
+}
+
+.gallery-section figure:hover {
+    transform: translateY(-10px);
+}
+
+.gallery-section img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-section figcaption {
+    padding: 1.5rem;
+    text-align: center;
+    font-size: 1.1rem;
+    color: #555555;
+    background-color: #FFFFFF;
+}
+
+/* Responsive fine-tuning */
+@media (max-width: 768px) {
+    .gallery-section {
+        grid-template-columns: 1fr;
+        padding: 3rem 1.5rem;
+    }
+
+    .gallery-section img {
+        height: 250px;
+    }
+}
+
+/* Contact Page */
+.contact-icon {
+    width: 200px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    flex-shrink: 0;
+}
+
+.text-left h2,
+.text-right h2 {
+    font-size: 2.4rem;
+    color: #2D5A3D;
+    margin-bottom: 1rem;
+}
+
+.text-left p,
+.text-right p {
+    font-size: 1.2rem;
+    color: #555555;
+    margin-bottom: 1.5rem;
+}
+
+.contact-link {
+    font-size: 1.4rem;
+    color: #688F6E;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.8rem 1.5rem;
+    border: 2px solid #688F6E;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.contact-link:hover {
+    background-color: #688F6E;
+    color: #FFFFFF;
+}
+
+/* Alternating backgrounds */
+main > section:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+main > section:nth-child(even) {
+    background-color: #F0F7F0;
+}
+
+/* Responsive */
+@media (max-width: 868px) {
+    .contact-icon {
+        width: 150px;
+        margin-bottom: 2rem;
+    }
+
+    .text-left,
+    .text-right {
+        text-align: center;
+    }
+
+    .contact-link {
+        display: inline-block;
+    }
+}
